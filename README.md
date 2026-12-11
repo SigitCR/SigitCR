@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Rchy. Digital and IT. Web apps, internal tools and small games, built to feel calm and simple." src="./assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Rchy. Digital and IT. Web apps, internal tools and small games, built to feel calm and simple." src="./header-light.svg" width="100%">
 </picture>
 
 <br>
@@ -20,9 +20,9 @@ I like software that stays out of the way: plenty of white space, one accent col
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img alt="Tech stack. Build: Google Apps Script, JavaScript, HTML and CSS, Bootstrap 5. Platforms: Odoo 18, Google Workspace, WordPress. Data and maps: Python, pandas, Leaflet, Folium. Games: Roblox Studio, Luau, Blender." src="./assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./stack-light.svg">
+  <img alt="Tech stack. Build: Google Apps Script, JavaScript, HTML and CSS, Bootstrap 5. Platforms: Odoo 18, Google Workspace, WordPress. Data and maps: Python, pandas, Leaflet, Folium. Games: Roblox Studio, Luau, Blender." src="./stack-light.svg" width="100%">
 </picture>
 
 ## Things I've built
